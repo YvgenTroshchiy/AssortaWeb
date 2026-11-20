@@ -34,6 +34,12 @@ app's `information_tag_*` strings. Leave whatever is already in the file. The ex
 `Delete my account` in `del.s2.p1` is an **email subject line we ask the visitor to type**, so it
 stays English in every locale - we read that inbox in English.
 
+**Feedback means writing to us by email**, at `contact@assorta.app` - `get.suggest` in the Get
+section and `footer.feedback` in the footer. The public Fider board both used to point at was
+dropped on 2026-11-20, so no locale may say *board*, *vote* or *roadmap* in those two keys any
+more. `get.suggest` is a `mailto:` link and therefore carries no `target` or `rel`, unlike the
+other links in the file.
+
 ## Values are HTML fragments - the part that breaks silently
 
 Every value is the inner HTML of an element, not plain text. Copy the markup across unchanged and

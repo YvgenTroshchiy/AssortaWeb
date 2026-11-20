@@ -37,7 +37,7 @@ Assorta is out on Google Play for Android and on the App Store for iPhone and iP
 
 - [Assorta on Google Play](https://play.google.com/store/apps/details?id=com.troshchiy.assorta): The Android app - live, free to install.
 - [Assorta on the App Store](https://apps.apple.com/app/id6791126062): The iOS app - live, free to install.
-- [Feedback board](https://assorta.fider.io/): Public board for suggesting features and voting on what we build next.
+- [Feedback](mailto:contact@assorta.app): Write to us - a bug, a feature idea, anything else. We read every message.
 
 ## Optional
 
