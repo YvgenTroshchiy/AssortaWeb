@@ -1,8 +1,4 @@
 {
-  "about.h2": "Wer Assorta macht",
-  "about.kicker": "Über uns",
-  "about.lede": "Assorta ist eine App für Notizen und Links für Android, iPhone und iPad, kostenlos zu installieren und kostenlos zu nutzen. Die ersten 15 KI-Sortierungen sind kostenlos, und abgelegt wird auch danach weiter. Assorta&nbsp;Pro ist ein optionales Abo, das das Limit für das KI-Sortieren aufhebt und die KI-Zusammenfassung dazugibt, abgerechnet über Apple oder Google.",
-  "about.operatorIntro": "Assorta wird entwickelt und betrieben von:",
   "app.aiSummary": "KI-Zusammenfassung",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Noch 15 kostenlose KI-Sortierungen",
   "app.reading": "<p>Wird gelesen und eingeordnet…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "System",
   "meta.description": "Assorta ist eine schnelle Ablage für Links, Notizen und Ideen. Wirf alles hinein - die KI legt es in die richtige Gruppe, und du findest es in Sekunden.",
   "meta.title": "Assorta - Alles speichern. In Sekunden wiederfinden.",
-  "nav.about": "Über uns",
   "nav.demo": "Demovideo",
   "nav.features": "Funktionen",
   "nav.getApp": "App holen",

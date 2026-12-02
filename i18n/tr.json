@@ -1,8 +1,4 @@
 {
-  "about.h2": "Assorta’yı kim yapıyor",
-  "about.kicker": "Hakkında",
-  "about.lede": "Assorta; Android, iPhone ve iPad için bir not ve bağlantı uygulamasıdır, kurulumu ve kullanımı ücretsizdir. İlk 15 yapay zekâ sıralaması ücretsizdir, sonrasında da yerleştirme çalışmaya devam eder. Assorta&nbsp;Pro, yapay zekâ sıralama sınırını kaldıran ve Yapay zekâ özeti ekleyen isteğe bağlı bir aboneliktir; faturalandırmayı Apple ya da Google yapar.",
-  "about.operatorIntro": "Assorta’yı geliştiren ve işleten:",
   "app.aiSummary": "Yapay zekâ özeti",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>15 ücretsiz yapay zekâ sıralaması kaldı",
   "app.reading": "<p>Okuyor ve nereye ait olduğunu belirliyor…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Sistem",
   "meta.description": "Assorta, bağlantılar, notlar ve fikirler için tek ve hızlı bir gelen kutusu. İçine ne atarsanız atın - yapay zekâ doğru gruba koyar, saniyeler içinde bulun.",
   "meta.title": "Assorta - Her şeyi kaydedin. Saniyeler içinde bulun.",
-  "nav.about": "Hakkında",
   "nav.demo": "Tanıtım",
   "nav.features": "Özellikler",
   "nav.getApp": "Uygulamayı edinin",

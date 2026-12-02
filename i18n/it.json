@@ -1,8 +1,4 @@
 {
-  "about.h2": "Chi fa Assorta",
-  "about.kicker": "Chi siamo",
-  "about.lede": "Assorta è un’app per note e link per Android, iPhone e iPad, gratuita da installare\n      e da usare. I primi 15 ordinamenti AI sono gratis, e l’archiviazione continua a funzionare\n      anche dopo. Assorta&nbsp;Pro è un abbonamento facoltativo che toglie il limite\n      dell’ordinamento AI e aggiunge il Riassunto AI, con addebito da parte di Apple o Google.",
-  "about.operatorIntro": "Assorta è sviluppata e gestita da:",
   "app.aiSummary": "Riassunto AI",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>15 ordinamenti AI gratuiti rimasti",
   "app.reading": "<p>Lettura in corso per capire dove inserirla…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Sistema",
   "meta.description": "Assorta è un’unica inbox veloce per link, note e idee. Buttaci dentro qualsiasi cosa - l’AI la mette nel gruppo giusto, così la ritrovi in pochi secondi.",
   "meta.title": "Assorta - Salva tutto. Ritrovalo in pochi secondi.",
-  "nav.about": "Chi siamo",
   "nav.demo": "Video",
   "nav.features": "Funzionalità",
   "nav.getApp": "Scarica l’app",

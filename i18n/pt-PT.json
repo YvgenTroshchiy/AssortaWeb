@@ -1,8 +1,4 @@
 {
-  "about.h2": "Quem está por trás do Assorta",
-  "about.kicker": "Sobre",
-  "about.lede": "O Assorta é uma aplicação de notas e links para Android, iPhone e iPad, gratuita para instalar e gratuita para usar. As primeiras 15 classificações com IA são grátis, e a arrumação continua a funcionar depois disso. O Assorta&nbsp;Pro é uma subscrição opcional que tira o limite de classificação com IA e acrescenta o Resumo com IA, cobrada pela Apple ou pela Google.",
-  "about.operatorIntro": "O Assorta é desenvolvido e mantido por:",
   "app.aiSummary": "Resumo com IA",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Restam 15 classificações gratuitas com IA",
   "app.reading": "<p>Lendo e descobrindo onde isso se encaixa…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Sistema",
   "meta.description": "O Assorta é uma caixa de entrada rápida para links, notas e ideias. Deite cá o que for - a IA arruma no grupo certo, e encontra em segundos.",
   "meta.title": "Assorta - Guarde tudo. Encontre em segundos.",
-  "nav.about": "Sobre",
   "nav.demo": "Vídeo",
   "nav.features": "Funcionalidades",
   "nav.getApp": "Obter a aplicação",

@@ -1,8 +1,4 @@
 {
-  "about.h2": "Kik készítik az Assortát",
-  "about.kicker": "Rólunk",
-  "about.lede": "Az Assorta jegyzet- és linkalkalmazás Androidra, iPhone-ra és iPadre; a telepítése\n      ingyenes, a használata is. Az első 15 AI-rendezés ingyenes, és a besorolás utána is működik.\n      Az Assorta&nbsp;Pro opcionális előfizetés, amely leveszi az AI-rendezés korlátját, és\n      hozzáadja az AI-összefoglalót; az Apple vagy a Google számlázza.",
-  "about.operatorIntro": "Az Assortát fejleszti és üzemelteti:",
   "app.aiSummary": "AI-összefoglaló",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Még 15 ingyenes AI-rendezés maradt",
   "app.reading": "<p>Olvassuk, és kitaláljuk, hova tartozik…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Rendszer",
   "meta.description": "Az Assorta egy gyors bejövő doboz linkeknek, jegyzeteknek és ötleteknek. Dobj be bármit - az AI a jó csoportba teszi, így másodpercek alatt megtalálod.",
   "meta.title": "Assorta - Ments el mindent. Találd meg gyorsan.",
-  "nav.about": "Rólunk",
   "nav.demo": "Demó",
   "nav.features": "Funkciók",
   "nav.getApp": "Töltsd le",

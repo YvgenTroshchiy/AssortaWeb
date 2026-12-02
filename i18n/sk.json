@@ -1,8 +1,4 @@
 {
-  "about.h2": "Kto Assortu robí",
-  "about.kicker": "O nás",
-  "about.lede": "Assorta je aplikácia na poznámky a odkazy pre Android, iPhone a iPad, zadarmo na\n      inštaláciu aj na používanie. Prvých 15 AI triedení je zadarmo a triediť sa bude aj potom.\n      Assorta&nbsp;Pro je voliteľné predplatné, ktoré limit AI triedení odstráni a pridá AI\n      zhrnutie; účtuje ho Apple alebo Google.",
-  "about.operatorIntro": "Assortu vyvíja a prevádzkuje:",
   "app.aiSummary": "AI zhrnutie",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Zostáva 15 bezplatných AI triedení",
   "app.reading": "<p>Čítame to a zisťujeme, kam to patrí…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Podľa systému",
   "meta.description": "Assorta je jedna rýchla schránka na odkazy, poznámky a nápady. Hoďte tam čokoľvek - AI to zatriedi do správnej skupiny, takže to nájdete za pár sekúnd.",
   "meta.title": "Assorta - Uložte všetko. Nájdite to za pár sekúnd.",
-  "nav.about": "O nás",
   "nav.demo": "Demo",
   "nav.features": "Funkcie",
   "nav.getApp": "Stiahnuť aplikáciu",

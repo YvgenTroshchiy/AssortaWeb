@@ -1,8 +1,4 @@
 {
-  "about.h2": "Kuka tekee Assortaa",
-  "about.kicker": "Tietoa",
-  "about.lede": "Assorta on muistiinpano- ja linkkisovellus Androidille, iPhonelle ja iPadille - ilmainen asentaa ja ilmainen käyttää. Ensimmäiset 15 AI-lajittelua ovat ilmaisia, ja lajittelu jatkuu senkin jälkeen. Assorta&nbsp;Pro on vapaaehtoinen tilaus, joka poistaa AI-lajittelun rajan ja lisää AI-tiivistelmän. Laskutuksen hoitaa Apple tai Google.",
-  "about.operatorIntro": "Assortan kehittää ja sitä ylläpitää:",
   "app.aiSummary": "AI-tiivistelmä",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>15 ilmaista AI-lajittelua jäljellä",
   "app.reading": "<p>Luetaan ja selvitetään, mihin se kuuluu…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Järjestelmä",
   "meta.description": "Assorta on yksi nopea saapuneet-kansio linkeille, muistiinpanoille ja ideoille. Pudota mitä tahansa sisään - AI vie sen oikeaan ryhmään.",
   "meta.title": "Assorta - Tallenna kaikki. Löydä se sekunneissa.",
-  "nav.about": "Tietoa",
   "nav.demo": "Esittely",
   "nav.features": "Ominaisuudet",
   "nav.getApp": "Hanki sovellus",

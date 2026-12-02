@@ -1,8 +1,4 @@
 {
-  "about.h2": "Who makes Assorta",
-  "about.kicker": "About",
-  "about.lede": "Assorta is a notes and links app for Android, iPhone and iPad, free to install\n      and free to use. The first 15 AI sorts are free, and filing keeps working after that.\n      Assorta&nbsp;Pro is an optional subscription that lifts the AI sorting limit and adds AI\n      Summary, billed by Apple or Google.",
-  "about.operatorIntro": "Assorta is developed and operated by:",
   "app.aiSummary": "AI Summary",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>15 free AI sorts left",
   "app.reading": "<p>Reading it and figuring out where it belongs…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "System",
   "meta.description": "Assorta is one fast inbox for links, notes and ideas. Drop anything in - AI files it into the right group, so you find it in seconds.",
   "meta.title": "Assorta - Save everything. Find it in seconds.",
-  "nav.about": "About",
   "nav.demo": "Demo",
   "nav.features": "Features",
   "nav.getApp": "Get the app",

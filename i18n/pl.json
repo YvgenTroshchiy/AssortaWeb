@@ -1,8 +1,4 @@
 {
-  "about.h2": "Kto tworzy Assortę",
-  "about.kicker": "O nas",
-  "about.lede": "Assorta to aplikacja do notatek i linków na Androida, iPhone’a i iPada - instalujesz\n      i korzystasz za darmo. Pierwsze 15 sortowań AI jest bezpłatne, a sortowanie działa dalej\n      także potem. Assorta&nbsp;Pro to opcjonalna subskrypcja, która zdejmuje limit sortowań AI\n      i dodaje Podsumowanie AI, rozliczana przez Apple lub Google.",
-  "about.operatorIntro": "Assortę tworzy i prowadzi:",
   "app.aiSummary": "Podsumowanie AI",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Pozostało 15 bezpłatnych sortowań AI",
   "app.reading": "<p>Czytam i sprawdzam, gdzie to pasuje…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Systemowy",
   "meta.description": "Assorta to jedna szybka skrzynka na linki, notatki i pomysły. Wrzuć cokolwiek - AI odkłada to do właściwej grupy, żebyś znalazł to w kilka sekund.",
   "meta.title": "Assorta - Zapisz wszystko. Znajdź w kilka sekund.",
-  "nav.about": "O nas",
   "nav.demo": "Demo",
   "nav.features": "Funkcje",
   "nav.getApp": "Pobierz aplikację",

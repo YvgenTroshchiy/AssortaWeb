@@ -1,8 +1,4 @@
 {
-  "about.h2": "Ai làm ra Assorta",
-  "about.kicker": "Giới thiệu",
-  "about.lede": "Assorta là ứng dụng ghi chú và liên kết cho Android, iPhone và iPad, cài đặt miễn phí và dùng miễn phí. 15 lượt phân loại AI đầu tiên là miễn phí, và việc phân loại vẫn chạy sau đó. Assorta&nbsp;Pro là gói đăng ký tùy chọn giúp gỡ giới hạn phân loại AI và thêm Tóm tắt AI, do Apple hoặc Google thu phí.",
-  "about.operatorIntro": "Assorta được phát triển và vận hành bởi:",
   "app.aiSummary": "Tóm tắt AI",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Còn 15 lượt phân loại AI miễn phí",
   "app.reading": "<p>Đang đọc và tìm xem nó thuộc về đâu…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Theo hệ thống",
   "meta.description": "Assorta là hộp thư đến nhanh cho liên kết, ghi chú và ý tưởng. Thả bất cứ thứ gì vào - AI xếp vào đúng nhóm, để bạn tìm lại trong vài giây.",
   "meta.title": "Assorta - Lưu mọi thứ. Tìm lại trong vài giây.",
-  "nav.about": "Giới thiệu",
   "nav.demo": "Demo",
   "nav.features": "Tính năng",
   "nav.getApp": "Tải ứng dụng",

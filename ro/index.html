@@ -646,11 +646,6 @@
   footer { border-top: 1px solid var(--line); padding: 34px 0; }
   footer .wrap { display: flex; align-items: center; gap: 14px; color: var(--text-dim); font-size: 14px; }
   footer .spacer { margin-inline-start: auto; }
-  #about { padding-bottom: 76px; }
-  #about .lede { max-width: none; margin-bottom: 34px; }
-  #about .operator-intro { color: var(--text-dim); margin-bottom: 10px; }
-  #about .operator { font-style: normal; line-height: 1.7; }
-  #about .operator a { color: inherit; }
   footer .wrap.fine { display: block; margin-top: 16px; font-size: 12.5px; line-height: 1.55; }
   footer .wrap.fine p { margin: 0 0 6px; }
   footer .wrap.fine p:last-child { margin-bottom: 0; }
@@ -960,7 +955,6 @@
     <a class="link" href="#how">Cum funcționează</a>
     <a class="link" href="#features">Funcții</a>
     <a class="link" href="#screens">Ecrane</a>
-    <a class="link" href="#about">Despre</a>
     <button class="theme-btn" id="theme-btn" type="button">
       <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M4.35 4.35l1.5 1.5M18.15 18.15l1.5 1.5M2.6 12h2.1M19.3 12h2.1M4.35 19.65l1.5-1.5M18.15 5.85l1.5-1.5"/></svg>
       <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9z"/></svg>
@@ -1316,22 +1310,6 @@
   </div>
 </section>
 
-<section id="about">
-  <div class="wrap">
-    <p class="kicker">Despre</p>
-    <h2>Cine face Assorta</h2>
-    <p class="lede">Assorta este o aplicație de notițe și linkuri pentru Android, iPhone și iPad, gratuită
-      la instalare și gratuită la folosire. Primele 15 sortări AI sunt gratuite, iar clasificarea
-      merge înainte și după aceea. Assorta&nbsp;Pro este un abonament opțional care scoate limita
-      sortărilor AI și adaugă Rezumat AI, facturat de Apple sau de Google.</p>
-    <p class="operator-intro">Assorta este dezvoltată și operată de:</p>
-    <address class="operator">
-      Individual Entrepreneur Yevhen Troshchii<br>
-      Odesa, Ukraine<br>
-      <!--email_off--><a href="mailto:contact@assorta.app">contact@assorta.app</a><!--email_on-->
-    </address>
-  </div>
-</section>
 </main>
 
 <footer>
@@ -1346,7 +1324,7 @@
     <span>·</span>
     <a href="mailto:contact@assorta.app" style="color:inherit;text-decoration:none">Feedback</a>
     <span>·</span>
-    <a id="email-link" href="#" style="color:inherit;text-decoration:none">Scrie-ne</a><noscript> (contact [at] assorta [dot] app)</noscript>
+    <!--email_off--><a href="mailto:contact@assorta.app" style="color:inherit;text-decoration:none">Scrie-ne</a><!--email_on-->
     <span>·</span>
     <span>Android · iOS</span>
   </div>
@@ -1609,17 +1587,6 @@
   }
 
   sync();
-})();
-
-// Assemble the email at runtime so it never appears in the page source (anti-scraping).
-(function () {
-  var user = "contact";                        // contact
-  var domain = ["assorta", "app"].join(".");   // assorta.app
-  var addr = user + "@" + domain;
-  var link = document.getElementById("email-link");
-  if (link) {
-    link.href = "mailto:" + addr;
-  }
 })();
 
 // LANGUAGE PICKER

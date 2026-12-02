@@ -1,8 +1,4 @@
 {
-  "about.h2": "Cine face Assorta",
-  "about.kicker": "Despre",
-  "about.lede": "Assorta este o aplicație de notițe și linkuri pentru Android, iPhone și iPad, gratuită\n      la instalare și gratuită la folosire. Primele 15 sortări AI sunt gratuite, iar clasificarea\n      merge înainte și după aceea. Assorta&nbsp;Pro este un abonament opțional care scoate limita\n      sortărilor AI și adaugă Rezumat AI, facturat de Apple sau de Google.",
-  "about.operatorIntro": "Assorta este dezvoltată și operată de:",
   "app.aiSummary": "Rezumat AI",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Ți-au rămas 15 sortări AI gratuite",
   "app.reading": "<p>O citim și ne dăm seama unde se potrivește…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Sistem",
   "meta.description": "Assorta este o cutie rapidă pentru linkuri, notițe și idei. Pune orice înăuntru - AI îl pune în grupul potrivit, ca să-l găsești în câteva secunde.",
   "meta.title": "Assorta - Salvează tot. Găsește în câteva secunde.",
-  "nav.about": "Despre",
   "nav.demo": "Demo",
   "nav.features": "Funcții",
   "nav.getApp": "Descarcă aplicația",

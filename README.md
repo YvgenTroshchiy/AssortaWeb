@@ -125,18 +125,24 @@ read is useless, so the anti-scraping trick is deliberately not applied.
 
 ## The operator address and Cloudflare email obfuscation
 
-`index.html`, `privacy.html` and `terms.html` name the operator (`Individual Entrepreneur
-Yevhen Troshchii, Odesa, Ukraine`) with `contact@assorta.app` in plain text. That address has
-to be readable without JavaScript: a Google Ads policy reviewer looks for contact information
-in the page source, and the account was suspended once under Unacceptable business practices
-with the site carrying no contact details a crawler could see.
+`privacy.html`, `terms.html` and every `delete-account.html` name the operator (`Individual
+Entrepreneur Yevhen Troshchii, Odesa, Ukraine`) with `contact@assorta.app` in plain text. The home
+page does not show it: its About block was removed on 2026-12-02 (owner's call: personal details do
+not belong on the landing page); only its JSON-LD still names the operator. Google Ads' Unacceptable
+business practices policy forbids hiding who the business is, and asks for contact details on the
+*website* only as a best practice (https://support.google.com/adspolicy/answer/15938071, read
+2026-12-02). *Overturn:* Google changing that policy, or an Ads reviewer asking for the operator there.
+
+The home page footer keeps a plain `mailto:` link: the contact address has to be readable without
+JavaScript, because the Ads account was suspended once under that policy with the site carrying no
+contact details a crawler could see.
 
 Cloudflare's Scrape Shield rewrites any plain address it finds into `[email protected]` plus a
-JS decoder, which reintroduces exactly that problem. The three operator blocks are therefore
+JS decoder, which reintroduces exactly that problem. The operator blocks and the footer link are therefore
 wrapped in `<!--email_off--> … <!--email_on-->`, the documented opt-out. Keep the markers on any
 new plain-text address, and do not "clean them up" as stray comments.
 
-The JS-assembled `email-link` used elsewhere on those pages stays as it is - it is an
+The JS-assembled `email-link` on the legal and delete-account pages stays as it is - it is an
 anti-scraping measure for the general contact link, and each occurrence has a `<noscript>`
 fallback spelling the address out.
 

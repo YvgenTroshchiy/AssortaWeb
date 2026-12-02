@@ -1,8 +1,4 @@
 {
-  "about.h2": "Vilka gör Assorta",
-  "about.kicker": "Om",
-  "about.lede": "Assorta är en app för anteckningar och länkar till Android, iPhone och iPad - gratis att installera och gratis att använda. De första 15 AI-sorteringarna är gratis, och sorteringen fortsätter fungera efter det. Assorta&nbsp;Pro är ett valfritt abonnemang som tar bort gränsen för AI-sortering och lägger till AI-sammanfattning, och som Apple eller Google debiterar.",
-  "about.operatorIntro": "Assorta utvecklas och drivs av:",
   "app.aiSummary": "AI-sammanfattning",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>15 gratis AI-sorteringar kvar",
   "app.reading": "<p>Läser den och listar ut var den hör hemma…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Systemspråk",
   "meta.description": "Assorta är en snabb inkorg för länkar, anteckningar och idéer. Släpp in vad som helst - AI lägger det i rätt grupp, så du hittar det på sekunder.",
   "meta.title": "Assorta - Spara allt. Hitta det på sekunder.",
-  "nav.about": "Om",
   "nav.demo": "Demo",
   "nav.features": "Funktioner",
   "nav.getApp": "Hämta appen",

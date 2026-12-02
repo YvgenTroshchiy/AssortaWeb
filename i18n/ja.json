@@ -1,8 +1,4 @@
 {
-  "about.h2": "Assorta の開発・運営",
-  "about.kicker": "運営者情報",
-  "about.lede": "Assorta は Android、iPhone、iPad 向けのメモとリンクのアプリで、インストールも利用も無料です。\n      最初の 15 回の AI 仕分けは無料で、そのあとも仕分けは動き続けます。Assorta&nbsp;Pro は任意の\n      サブスクリプションで、AI 仕分けの上限がなくなり、AI 要約が加わります。課金は Apple または\n      Google が行います。",
-  "about.operatorIntro": "Assorta の開発・運営者：",
   "app.aiSummary": "AI 要約",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>無料の AI 仕分けは残り 15 回",
   "app.reading": "<p>内容を読み取り、保存先を判断しています…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "システム",
   "meta.description": "Assorta はリンク、メモ、アイデアのための速いインボックス。何でも放り込めば AI が正しいグループに入れるので、数秒で見つかります。",
   "meta.title": "Assorta - なんでも保存。数秒で見つかる。",
-  "nav.about": "運営元",
   "nav.demo": "デモ",
   "nav.features": "機能",
   "nav.getApp": "アプリを入手",

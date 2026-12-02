@@ -1,8 +1,4 @@
 {
-  "about.h2": "Wie maakt Assorta",
-  "about.kicker": "Over ons",
-  "about.lede": "Assorta is een app voor notities en links voor Android, iPhone en iPad, gratis te installeren en gratis te gebruiken. De eerste 15 AI-sorteringen zijn gratis, en het opbergen blijft daarna werken. Assorta&nbsp;Pro is een optioneel abonnement dat de limiet op AI-sorteren weghaalt en AI-samenvatting toevoegt, gefactureerd door Apple of Google.",
-  "about.operatorIntro": "Assorta wordt ontwikkeld en beheerd door:",
   "app.aiSummary": "AI-samenvatting",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Nog 15 gratis AI-sorteringen",
   "app.reading": "<p>Even lezen en uitzoeken waar het hoort…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Systeem",
   "meta.description": "Assorta is één snelle inbox voor links, notities en ideeën. Zet er alles in - AI bergt het op in de juiste groep, zodat je het in seconden terugvindt.",
   "meta.title": "Assorta - Bewaar alles. Vind het in seconden.",
-  "nav.about": "Over ons",
   "nav.demo": "Video",
   "nav.features": "Functies",
   "nav.getApp": "Download de app",

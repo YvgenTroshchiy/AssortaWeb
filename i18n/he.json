@@ -1,8 +1,4 @@
 {
-  "about.h2": "מי עומד מאחורי Assorta",
-  "about.kicker": "עלינו",
-  "about.lede": "Assorta היא אפליקציית פתקים וקישורים ל-Android, ל-iPhone ול-iPad, חינם להתקנה וחינם לשימוש. 15 מיוני ה-AI הראשונים בחינם, והסידור ממשיך לעבוד גם אחר כך. Assorta&nbsp;Pro הוא מנוי אופציונלי שמסיר את מגבלת מיון ה-AI ומוסיף סיכום AI, בחיוב של Apple או Google.",
-  "about.operatorIntro": "את Assorta מפתחים ומפעילים:",
   "app.aiSummary": "סיכום AI",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>נותרו 15 מיוני AI בחינם",
   "app.reading": "<p>קוראים ומבינים לאן זה שייך…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "לפי המערכת",
   "meta.description": "Assorta היא תיבה אחת ומהירה לקישורים, לפתקים ולרעיונות. זרקו פנימה כל דבר - ה-AI יכניס אותו לקבוצה הנכונה, ותמצאו אותו תוך שניות.",
   "meta.title": "Assorta - שמרו הכול. מצאו תוך שניות.",
-  "nav.about": "עלינו",
   "nav.demo": "הדגמה",
   "nav.features": "יכולות",
   "nav.getApp": "להורדת האפליקציה",

@@ -1,8 +1,4 @@
 {
-  "about.h2": "Siapa yang membuat Assorta",
-  "about.kicker": "Tentang",
-  "about.lede": "Assorta adalah aplikasi catatan dan tautan untuk Android, iPhone, dan iPad, gratis dipasang\n      dan gratis dipakai. 15 penyortiran AI pertama gratis, dan penyortiran tetap berjalan setelah\n      itu. Assorta&nbsp;Pro adalah langganan opsional yang menghapus batas penyortiran AI dan\n      menambahkan Ringkasan AI, ditagih oleh Apple atau Google.",
-  "about.operatorIntro": "Assorta dikembangkan dan dioperasikan oleh:",
   "app.aiSummary": "Ringkasan AI",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>Sisa pengelompokan AI gratis: 15",
   "app.reading": "<p>Sedang membaca dan menentukan tempatnya…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Sistem",
   "meta.description": "Assorta, kotak masuk cepat untuk tautan, catatan, dan ide. Masukkan apa saja - AI menaruhnya di grup yang tepat, dan Anda menemukannya dalam sekejap.",
   "meta.title": "Assorta - Simpan semuanya. Temukan dalam hitungan detik.",
-  "nav.about": "Tentang",
   "nav.demo": "Demo",
   "nav.features": "Fitur",
   "nav.getApp": "Dapatkan aplikasi",

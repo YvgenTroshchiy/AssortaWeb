@@ -1,8 +1,4 @@
 {
-  "about.h2": "Qui fait Assorta",
-  "about.kicker": "À propos",
-  "about.lede": "Assorta est une app de notes et de liens pour Android, iPhone et iPad, gratuite à\n      installer et gratuite à utiliser. Les 15 premiers tris par IA sont gratuits, et le tri\n      continue de fonctionner ensuite. Assorta&nbsp;Pro est un abonnement facultatif qui supprime\n      la limite de tri par IA et ajoute le Résumé par IA, facturé par Apple ou Google.",
-  "about.operatorIntro": "Assorta est développé et exploité par :",
   "app.aiSummary": "Résumé par IA",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>15 tris IA gratuits restants",
   "app.reading": "<p>Lecture et classement en cours…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "Système",
   "meta.description": "Assorta, une boîte de réception rapide pour liens, notes et idées. Déposez n’importe quoi - l’IA le range dans le bon groupe, et vous le retrouvez vite.",
   "meta.title": "Assorta - Enregistrez tout. Retrouvez-le en quelques secondes.",
-  "nav.about": "À propos",
   "nav.demo": "Démo",
   "nav.features": "Fonctionnalités",
   "nav.getApp": "Télécharger l’app",

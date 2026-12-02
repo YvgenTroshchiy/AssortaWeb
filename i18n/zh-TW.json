@@ -1,8 +1,4 @@
 {
-  "about.h2": "Assorta 是誰做的",
-  "about.kicker": "關於",
-  "about.lede": "Assorta 是一款給 Android、iPhone 和 iPad 使用的筆記與連結 App，免費安裝，免費使用。前 15 次 AI 分類免費，之後歸整照常運作。Assorta&nbsp;Pro 是選用的訂閱，它拿掉 AI 分類的上限並加入 AI 摘要，由 Apple 或 Google 收費。",
-  "about.operatorIntro": "Assorta 由以下主體開發與營運：",
   "app.aiSummary": "AI 摘要",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>還剩 15 次免費 AI 分類",
   "app.reading": "<p>正在讀取，判斷它該放在哪裡…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "跟隨系統",
   "meta.description": "Assorta 是一個裝下連結、筆記與點子的快速收件匣。什麼都能丟進來 - AI 會把它歸進正確的群組，幾秒就找得回來。",
   "meta.title": "Assorta - 儲存一切，幾秒就找得回來。",
-  "nav.about": "關於",
   "nav.demo": "示範",
   "nav.features": "功能",
   "nav.getApp": "取得 App",

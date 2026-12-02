@@ -646,11 +646,6 @@
   footer { border-top: 1px solid var(--line); padding: 34px 0; }
   footer .wrap { display: flex; align-items: center; gap: 14px; color: var(--text-dim); font-size: 14px; }
   footer .spacer { margin-inline-start: auto; }
-  #about { padding-bottom: 76px; }
-  #about .lede { max-width: none; margin-bottom: 34px; }
-  #about .operator-intro { color: var(--text-dim); margin-bottom: 10px; }
-  #about .operator { font-style: normal; line-height: 1.7; }
-  #about .operator a { color: inherit; }
   footer .wrap.fine { display: block; margin-top: 16px; font-size: 12.5px; line-height: 1.55; }
   footer .wrap.fine p { margin: 0 0 6px; }
   footer .wrap.fine p:last-child { margin-bottom: 0; }
@@ -960,7 +955,6 @@
     <a class="link" href="#how">Zo werkt het</a>
     <a class="link" href="#features">Functies</a>
     <a class="link" href="#screens">Schermen</a>
-    <a class="link" href="#about">Over ons</a>
     <button class="theme-btn" id="theme-btn" type="button">
       <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.1M12 19.3v2.1M4.35 4.35l1.5 1.5M18.15 18.15l1.5 1.5M2.6 12h2.1M19.3 12h2.1M4.35 19.65l1.5-1.5M18.15 5.85l1.5-1.5"/></svg>
       <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9z"/></svg>
@@ -1312,19 +1306,6 @@
   </div>
 </section>
 
-<section id="about">
-  <div class="wrap">
-    <p class="kicker">Over ons</p>
-    <h2>Wie maakt Assorta</h2>
-    <p class="lede">Assorta is een app voor notities en links voor Android, iPhone en iPad, gratis te installeren en gratis te gebruiken. De eerste 15 AI-sorteringen zijn gratis, en het opbergen blijft daarna werken. Assorta&nbsp;Pro is een optioneel abonnement dat de limiet op AI-sorteren weghaalt en AI-samenvatting toevoegt, gefactureerd door Apple of Google.</p>
-    <p class="operator-intro">Assorta wordt ontwikkeld en beheerd door:</p>
-    <address class="operator">
-      Individual Entrepreneur Yevhen Troshchii<br>
-      Odesa, Ukraine<br>
-      <!--email_off--><a href="mailto:contact@assorta.app">contact@assorta.app</a><!--email_on-->
-    </address>
-  </div>
-</section>
 </main>
 
 <footer>
@@ -1339,7 +1320,7 @@
     <span>·</span>
     <a href="mailto:contact@assorta.app" style="color:inherit;text-decoration:none">Feedback geven</a>
     <span>·</span>
-    <a id="email-link" href="#" style="color:inherit;text-decoration:none">Mail ons</a><noscript> (contact [at] assorta [dot] app)</noscript>
+    <!--email_off--><a href="mailto:contact@assorta.app" style="color:inherit;text-decoration:none">Mail ons</a><!--email_on-->
     <span>·</span>
     <span>Android · iOS</span>
   </div>
@@ -1596,17 +1577,6 @@
   }
 
   sync();
-})();
-
-// Assemble the email at runtime so it never appears in the page source (anti-scraping).
-(function () {
-  var user = "contact";                        // contact
-  var domain = ["assorta", "app"].join(".");   // assorta.app
-  var addr = user + "@" + domain;
-  var link = document.getElementById("email-link");
-  if (link) {
-    link.href = "mailto:" + addr;
-  }
 })();
 
 // LANGUAGE PICKER

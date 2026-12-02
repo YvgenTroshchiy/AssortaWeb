@@ -1,8 +1,4 @@
 {
-  "about.h2": "Assorta कौन बनाता है",
-  "about.kicker": "हमारे बारे में",
-  "about.lede": "Assorta, Android, iPhone और iPad के लिए नोट और लिंक का ऐप है - इंस्टॉल करना मुफ़्त\n      और इस्तेमाल भी मुफ़्त। पहले 15 AI सॉर्ट मुफ़्त हैं, और उसके बाद भी छँटाई चलती रहती है।\n      Assorta&nbsp;Pro एक वैकल्पिक सब्सक्रिप्शन है, जो AI सॉर्टिंग की सीमा हटाता है और AI\n      सारांश जोड़ता है; इसकी बिलिंग Apple या Google करता है।",
-  "about.operatorIntro": "Assorta को बनाता और चलाता है:",
   "app.aiSummary": "AI सारांश",
   "app.freeSorts": "<span aria-hidden=\"true\">✦</span>15 मुफ़्त AI सॉर्ट बाकी",
   "app.reading": "<p>पढ़ रहे हैं और तय कर रहे हैं कि यह कहाँ जाएगा…</p><div class=\"add-bar\"></div>",
@@ -162,7 +158,6 @@
   "lang.system": "सिस्टम",
   "meta.description": "Assorta लिंक, नोट और आइडिया के लिए एक तेज़ इनबॉक्स है। कुछ भी डाल दीजिए - AI उसे सही ग्रुप में रख देता है, ताकि आप उसे सेकंडों में ढूँढ़ लें।",
   "meta.title": "Assorta - सब कुछ सेव करें, सेकंडों में ढूँढ़ें।",
-  "nav.about": "हमारे बारे में",
   "nav.demo": "डेमो",
   "nav.features": "फ़ीचर",
   "nav.getApp": "ऐप पाएँ",
